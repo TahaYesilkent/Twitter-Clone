@@ -1,0 +1,16 @@
+# Java
+target/
+*.class
+.mvn/
+.idea/
+*.iml
+
+# React
+node_modules/
+build/
+.env.local
+.env.development.local
+
+# OS
+.DS_Store
+Thumbs.db
